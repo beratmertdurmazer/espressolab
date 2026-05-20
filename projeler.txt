@@ -1,0 +1,81 @@
+Espressolab Dijital İnovasyon ve Oyunlaştırma Projeleri
+Yeni Nesil Kahve Deneyimi, Global Sadakat Ekosistemi ve Topluluk Odaklı Dijital Çözümler Strateji Dokümanı
+
+Proje Sahibi: Espressolab Dijital Dönüşüm & Ürün Geliştirme Departmanı
+Format: Yönetim Kurulu ve Değerlendirme Komitesi Strateji Sunumu
+Tarih: Mayıs 2026
+Sürüm: v1.0 (Eksiksiz Detay Metni)
+
+01 / YAPAY ZEKA VE KİŞİSELLEŞTİRME ÇÖZÜMLERİ
+1. "Kahve Gurmesi" Yapay Zekası (AI-Driven Personalized Taste)
+
+Proje Tanımı: Mevcut mobil uygulamalarda yer alan klasik "Önceki siparişlerini tekrarla" mantığını yapay zeka entegrasyonuyla bir adım öteye taşıyan, dinamik ve anlık veri odaklı çalışan bir kişiselleştirme projesidir.
+
+Arayüz Tasarımı: Kullanıcıyı yormayan, uzun ve karmaşık sorular sormayan, Tinder benzeri sağa/sola kaydırma (swipe) hareketleriyle veya eğlenceli-hızlı mikro testlerle çalışan minimalist ve eğlenceli bir mikro arayüz (Micro UI).
+
+Teknoloji & Yazılım: Kullanıcının o anki duygu durumuna ve moduna (Örn: çalışıyorum, yorgun hissediyorum, ferahlamak istiyorum), entegre lokasyon verisi üzerinden anlık hava durumuna ve kullanıcının geçmiş damak tadı/sipariş verilerine eşzamanlı olarak bakan yapay zeka tabanlı bir öneri algoritmasıdır.
+
+Uygulama ve Deneyim Kurgusu: Algoritma her gün kullanıcıya özel olarak optimize edilmiş, "Senin bugünkü Espressolab reçeten" başlığı altında yapay zeka tabanlı özelleştirilmiş kahve ve tatlı kombinasyonları sunar. Sistem, sadece geçmiş veriye bağımlı kalmayıp anlık çevresel faktörleri (sıcaklık, lokasyon, günün saati) de analiz sürecine dahil ederek hiper-kişiselleştirilmiş bir satış kanalı oluşturur.
+
+02 / KÜRESEL SADAKAT VE OYUNLAŞTIRMA (GAMIFICATION)
+2. "Espressolab Passport" (Global Sadakat & Keşif Gamification'ı)
+
+Proje Tanımı: Espressolab’in küresel ölçekte hızla büyümesini (Rotterdam, Cakarta, Kazakistan, İstanbul Merter Roastery vb.) temel alan ve kullanıcıların bu devasa küresel ağı doğrudan hissetmesini sağlayan bir uluslararası oyunlaştırma projesidir.
+
+Tasarım Konsepti: Retro-fütüristik esintiler taşıyan, dijital ortamda olmasına rağmen kullanıcıya fiziksel bir pasaport hissi ve ağırlığı veren, özel pul biriktirme animasyonlarıyla zenginleştirilmiş, ultra premium segmentte bir UI tasarımı.
+
+Yazılım & İşleyiş: Kullanıcılar dünyanın farklı şehirlerindeki veya farklı konseptlerdeki (Büyük ölçekli Roastery, kampüs içi şubeler, akaryakıt istasyonu içi Express noktaları vb.) Espressolab şubelerinden her kahve aldığında, dijital pasaportlarına o şubenin mimari veya kültürel kodlarına özel tasarlanmış benzersiz bir dijital pul (stamp) basılır.
+
+Acente & Pazarlama Katkısı: Kurgu, kullanıcıları şube keşfetmeye ve markayla derin bağ kurmaya yönlendirir. Örneğin; "5 farklı ülkedeki şubeden kahve al, 'Global Gezgin' rozetini kazan ve 1 ay boyunca tüm dünyadaki şubelerde geçerli %15 indirim hakkı yakala" gibi dönemsel büyüme mekanizmalarıyla marka sadakati uluslararası bir topluluk hareketine dönüştürülür.
+
+03 / MOBİL VE WEB TABANLI ADVERGAME PROJELERİ
+3. "Roastery Arcade" (Web-Tabanlı Mikro Piksel Oyun)
+
+Proje Tanımı: Espressolab'in ham kahve çekirdeklerini toplama, hassas kavurma ve doğru sıcaklık derecelerinde demleme gibi nitelikli operasyonel süreçlerini eğlenceli ve öğretici bir marka oyununa (Advergame) dönüştürme projesidir.
+
+Tasarım Konsepti: Retro-fütüristik esintilere sahip, 8-bit veya modern izometrik vektörel tasarımla kurgulanan; ikonik Espressolab şubelerinin mimarisini piksel sanatı (pixel art) estetiğiyle işleyen yenilikçi bir görsellik.
+
+Yazılım & Kurgu: Mevcut mobil uygulama içine gömülü (veya harici WebGL tabanlı) çalışan, sonsuz koşu (endless runner) ya da zamanlama/refleks odaklı bir kahve demleme simülasyonudur. LocalStorage ve hafif web teknolojileriyle sıfırdan inşa edileceği için ana uygulamanın boyutunu şişirmez ve performans kaybı yaratmaz.
+
+Oynanış ve Ödül Mekanizması: Kullanıcılar kahve sıralarını beklerken veya şubede vakit geçirirken bu mikro oyunu oynarlar. Haftalık olarak güncellenen skor tablosunda (leaderboard) ilk 10'a girmeyi başaran kullanıcılara sistem tarafından otomatik olarak "Master Barista" unvanı ve uygulama içi ücretsiz kahve kodları tanımlanır.
+
+4. "Crypto Bean: Çekirdek Avı" (Sonsuz Koşu - Endless Runner)
+
+Proje Tanımı: Dünyaca ünlü "Subway Surfers" veya "Sonic" oyunlarının dinamizmine sahip, ancak tamamen kahve dünyasının elementlerini barındıran, dikey ekranda tek elle rahatça oynanabilecek şekilde tasarlanmış yüksek tempolu bir mobil oyundur.
+
+Tasarım Konsepti: Son derece akıcı animasyonlar içeren, Espressolab’in ikonik siyah-beyaz bardak tasarımlarını, endüstriyel Roastery borularını ve fabrika estetiğini barındıran fütüristik bir atmosfer.
+
+Oynanış Mekaniği: Seçilebilir ana karakter (sevimli bir kahve çekirdeği karakteri ya da kaykaylı dinamik bir genç), devasa kahve kavurma makinelerinin, boru hatlarının ve şube masalarının arasından hızla koşar. Engellerden (yanlış kavrulmuş siyah çekirdekler, dökülen sütler) kaçarak en yüksek kalitedeki "Premium Green Beans" (Yeşil Kahve Çekirdekleri) elementlerini toplar.
+
+Ödül Ekonomisi ve Güvenlik: Oyunda toplanan her 1000 yeşil çekirdek, kullanıcının dijital cüzdanına anında "LabCoin" (Sadakat Puanı) olarak yansır. Olası suistimalleri ve bot kullanımlarını engellemek amacıyla oyuna katı bir günlük oynama sınırı (Örn: Günde en fazla 3 hak) getirilir. Bu sınır hem ödül enflasyonunu önler hem de kullanıcıda her gün uygulamaya girme alışkanlığı (retention) yaratır.
+
+5. "Alchemist: Reçete Laboratuvarı" (Bulmaca & Kombinasyon)
+
+Proje Tanımı: Espressolab’in temel marka konumlandırması olan "Lab" (Laboratuvar) ruhuna en uygun; popüler "2048" veya "Alchemy" tarzı mekaniklere sahip, zeka, mantık ve strateji odaklı bir birleştirme bulmacasıdır.
+
+Tasarım Konsepti: Modern bir kimya laboratuvarı şıklığında, koyu mod (dark mode) ve neon çizgilerle desteklenmiş, akışkan sıvı birleşme animasyonları barındıran, premium ve son derece minimal bir UI tasarımı.
+
+Oynanış Mekaniği: Ekranda temel ham maddeler yer alır: Su, Süt, Espresso Çekirdeği, Buz, Karamel, Buzlu Espresso vb. Oyuncu bu elementleri ekranda kaydırarak birbiriyle mantıksal kombinasyonlar dahilinde birleştirir. İki sütün birleşmesinden "Köpük", köpük ile espresso birleşmesinden "Latte" elde edilir. Temel amaç, en karmaşık ve en gizli Espressolab özel ürün reçetelerini bulmaktır.
+
+Ajans Dokunuşu ve O2O (Online-to-Offline) Entegrasyonu: Kullanıcı tarafından oyun içinde keşfedilen her yeni kahve tarifi (Örn: Creme Brulee Tahini Latte), kullanıcının ana menüsünde gerçek bir "İndirim Kuponu" veya "Hediye Ürün Deneyim Hakkı" olarak açılır. Kullanıcı dijital dünyada kendi açtığı gizli tarifi fiziksel şubeye giderek baristaya gösterebilir ve "Ben oyunda bu gizli reçeteyi açtım, deneyimlemek istiyorum" diyerek fiziksel tüketime dönüştürebilir.
+
+6. "Espressolab Trivia: Kahve Gurmesi" (Sosyal Yarışma - Real-Time Quiz)
+
+Proje Tanımı: Espressolab şubelerinde arkadaş gruplarıyla oturan ya da tek başına kahve tüketen "kahve entelektüelleri" ve gurmeleri için tasarlanmış anlık, canlı ve sosyal bir bilgi yarışması platformudur.
+
+Tasarım Konsepti: X (Twitter) veya popüler canlı yayın uygulamalarının arayüz dinamizmine ve hızına sahip; sade, gecikmesiz, tipografi ve okunan metin odaklı, rekabet hissini maksimuma çıkaran interaktif bir arayüz.
+
+Oynanış & Kurgu: Her akşam belirlenen spesifik bir saatte (veya şubedeki yerel Wi-Fi ağına bağlı olan kullanıcılar arasında anlık tetiklemeyle) 10 sorudan oluşan ödüllü bir kahve kültürü yarışması başlar. Yarışmada "Geisha çekirdeği hangi ülkeye aittir?", "Espresso makinesi kaç bar basınçla en ideal demlemeyi yapar?" gibi genel kültür, kahve botaniği ve demleme teknikleri soruları sorulur.
+
+Sosyal Etki ve Şube İçi Turnuvalar: Proje, şubeler arası ve masa içi turnuvaları tetikler. Sistem üzerinde anlık olarak "Şu an Kadıköy şubesinde en yüksek puanı alan masa" veya "Merter Roastery lideri" gibi lokasyon bazlı yerel rekabetler canlı olarak yayınlanır. Bu sayede şube içindeki masalar arası etkileşim, topluluk bilinci ve sosyal öncelikli (social-first) bir müşteri ekosistemi inşa edilir.
+
+04 / GİRİŞİMCİLİK EKOSİSTEMİ VE SOSYAL SORUMLULUK
+7. "Espresso Hub" (İnovasyon ve Girişimcilik Maratonu)
+
+Konsept ve İşleyiş: Bu proje, web ve mobil uygulama entegreli olarak ayda bir kez düzenlenen 3-5 saatlik yoğunlaştırılmış fikir maratonları (Hackathon/Ideathon) etrafında şekillenir. Etkinlik çağrıları, başlama saatinden tam bir gün önce kullanıcılara gönderilen push bildirimlerle duyurulur.
+
+Şube ve Konum Kuralı: Sürecin en kritik kuralı, katılımcıların yarışma süresince fiziksel olarak bir Espressolab şubesinde bulunması ve konum paylaşarak bu durumu doğrulamasıdır. Kısıtlı süre sonunda üretilen projeler, sunum veya video formatında sisteme yüklenerek değerlendirmeye alınır.
+
+Ödül ve Final Döngüsü: Değerlendirme süreci hem aylık hem de altı aylık periyotlara ayrılır. Aylık bazda kendi şehrinde ilk üçe giren ekiplere, uygulama cüzdanları üzerinden yüksek tutarlı kahve bakiyesi tanımlanır. Altı aylık periyodun sonunda ise o dönemin en başarılı 10 projesi seçilerek büyük bir Roastery şubesinde jüriye canlı sunum (Pitching) yapma hakkı kazanır. Bu büyük finalde birinci olan projeye Espressolab tarafından tohum yatırım, mentörlük ve kapsamlı iş geliştirme desteği sağlanır.
+
+Stratejik Etki (KSS): Bu kurgu, genç, dinamik ve üretken kitleyi rakip çalışma alanlarından veya diğer kahve zincirlerinden doğrudan Espressolab şubelerine çekerek sadık bir müşteri kitlesi yaratmayı hedefler. Aynı zamanda, ülkenin girişimcilik ekosistemine doğrudan yatırım yaparak markaya çok güçlü ve sürdürülebilir bir kurumsal sosyal sorumluluk misyonu kazandırır.

@@ -1,0 +1,348 @@
+:root {
+    --primary-red: #E31837;
+    --dark-red: #B7122B;
+    --bg-white: #FFFFFF;
+    --bg-light: #F8F9FA;
+    --text-dark: #212529;
+    --text-gray: #6C757D;
+    --border-color: #E9ECEF;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Outfit', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+}
+
+body {
+    background-color: var(--bg-white);
+    color: var(--text-dark);
+    line-height: 1.7;
+    -webkit-font-smoothing: antialiased;
+    overflow-x: hidden;
+}
+
+/* Header */
+header {
+    background-color: var(--bg-white);
+    text-align: center;
+    padding: 80px 20px;
+    border-bottom: 1px solid var(--border-color);
+}
+
+.logo-text {
+    font-weight: 900;
+    font-size: 3rem;
+    letter-spacing: -1px;
+    margin-bottom: 15px;
+    color: var(--text-dark);
+}
+
+.logo-text span {
+    color: var(--primary-red);
+}
+
+header h1 {
+    font-size: 1.25rem;
+    font-weight: 400;
+    color: var(--text-gray);
+    text-transform: uppercase;
+    letter-spacing: 3px;
+}
+
+/* Projects Section */
+.project-section {
+    display: flex;
+    flex-direction: column;
+}
+
+.project-row {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    border-bottom: 1px solid var(--border-color);
+}
+
+.project-row:nth-child(even) {
+    background-color: var(--bg-light);
+}
+
+@media (min-width: 992px) {
+    .project-row {
+        flex-direction: row;
+        align-items: center;
+    }
+    .project-row:nth-child(even) {
+        flex-direction: row-reverse;
+    }
+}
+
+/* Image Container */
+.project-image-container {
+    width: 100%;
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+@media (min-width: 992px) {
+    .project-image-container {
+        width: 50%;
+        padding: 40px;
+    }
+}
+
+.project-image {
+    width: 100%;
+    height: auto;
+    max-height: 600px;
+    object-fit: contain; /* Prevents rectangular images from clipping */
+    border-radius: 12px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+}
+
+/* Content Container */
+.project-content-container {
+    width: 100%;
+    padding: 40px 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+@media (min-width: 992px) {
+    .project-content-container {
+        width: 50%;
+        padding: 60px 40px;
+    }
+}
+
+.project-content {
+    max-width: 650px;
+    width: 100%;
+}
+
+.project-category {
+    font-size: 0.85rem;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    color: var(--primary-red);
+    font-weight: 700;
+    margin-bottom: 15px;
+    display: block;
+}
+
+.project-title {
+    font-size: 2rem;
+    font-weight: 800;
+    margin-bottom: 25px;
+    line-height: 1.2;
+    color: var(--text-dark);
+}
+
+.project-text-block p {
+    font-size: 1.05rem;
+    color: var(--text-gray);
+    margin-bottom: 15px;
+}
+
+.project-text-block strong {
+    color: var(--text-dark);
+    font-weight: 700;
+}
+
+/* Special Kaffe Card Fix */
+.kaffe-project {
+    background-color: #FAF8F5 !important; /* Elegant warm luxury coffee-cream */
+    position: relative;
+    overflow: hidden;
+    flex-direction: column !important; /* Stack vertically */
+    align-items: center !important;
+    border-bottom: 1px solid var(--border-color);
+}
+
+/* Elegant warm spotlight behind the images */
+.kaffe-project .project-image-container {
+    background: radial-gradient(circle, rgba(227, 24, 55, 0.06) 0%, rgba(227, 24, 55, 0) 70%) !important;
+    position: relative;
+    width: 100% !important;
+    max-width: 1100px !important;
+    padding: 80px 20px 40px 20px !important;
+    margin: 0 auto !important;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.kaffe-project .project-content-container {
+    width: 100% !important;
+    max-width: 800px !important;
+    padding: 20px 30px 80px 30px !important;
+    margin: 0 auto !important;
+}
+
+.kaffe-project .project-content {
+    max-width: 750px !important;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.kaffe-project .project-category {
+    color: var(--primary-red) !important; /* Premium brand accent color */
+    text-align: center !important;
+}
+
+.kaffe-project .project-title {
+    color: var(--text-dark) !important;
+    text-align: center !important;
+}
+
+.kaffe-project .project-text-block {
+    width: 100%;
+    text-align: left; /* Keep left alignment for readability */
+}
+
+.kaffe-project .project-text-block p {
+    color: var(--text-gray) !important;
+}
+
+.kaffe-project .project-text-block strong {
+    color: var(--text-dark) !important;
+}
+
+/* Premium Checklist Bullet Points for Kaffe */
+.kaffe-project .project-text-block ul {
+    list-style: none !important;
+    padding-left: 0 !important;
+    margin: 25px 0 !important;
+}
+
+.kaffe-project .project-text-block li {
+    color: var(--text-gray) !important;
+    position: relative !important;
+    padding-left: 32px !important;
+    margin-bottom: 16px !important;
+    font-size: 1.08rem !important;
+    line-height: 1.6 !important;
+}
+
+.kaffe-project .project-text-block li::before {
+    content: "✓" !important;
+    position: absolute !important;
+    left: 0 !important;
+    top: 2px !important;
+    color: var(--primary-red) !important; /* Gorgeous red checkmarks */
+    font-weight: 900 !important;
+    font-size: 1.2rem !important;
+    opacity: 0.95 !important;
+}
+
+/* Kaffe Double Image Showcase Layout */
+.kaffe-double-images {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    gap: 45px;
+    width: 100%;
+    max-width: 950px;
+    margin: 0 auto;
+}
+
+@media (max-width: 768px) {
+    .kaffe-double-images {
+        flex-direction: column;
+        gap: 30px;
+    }
+}
+
+.kaffe-box-item {
+    width: 48% !important;
+    max-width: 440px;
+    height: auto !important;
+    object-fit: contain;
+    border-radius: 0 !important;
+    box-shadow: none !important;
+    filter: drop-shadow(0 20px 40px rgba(0,0,0,0.22));
+    transform: rotate(-3deg);
+    transition: all 0.5s cubic-bezier(0.165, 0.84, 0.44, 1);
+}
+
+.kaffe-cover-item {
+    width: 44% !important;
+    max-width: 400px;
+    height: auto !important;
+    object-fit: contain;
+    border-radius: 16px !important;
+    border: 4px solid var(--bg-white);
+    box-shadow: 0 15px 35px rgba(0,0,0,0.12) !important;
+    transform: rotate(3deg);
+    transition: all 0.5s cubic-bezier(0.165, 0.84, 0.44, 1);
+}
+
+/* Dynamic Hover micro-animations */
+.kaffe-box-item:hover {
+    transform: rotate(-1deg) scale(1.04);
+    filter: drop-shadow(0 30px 60px rgba(0,0,0,0.3));
+}
+
+.kaffe-cover-item:hover {
+    transform: rotate(1deg) scale(1.04);
+    box-shadow: 0 25px 50px rgba(0,0,0,0.2) !important;
+}
+
+/* Call to Action Button Customization */
+.kaffe-project .download-btn {
+    background-color: var(--primary-red) !important;
+    color: var(--bg-white) !important;
+    box-shadow: 0 5px 15px rgba(227, 24, 55, 0.2) !important;
+}
+
+.kaffe-project .download-btn:hover {
+    background-color: var(--dark-red) !important;
+    box-shadow: 0 10px 25px rgba(227, 24, 55, 0.35) !important;
+    color: var(--bg-white) !important;
+}
+
+.download-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 18px 32px;
+    background-color: var(--bg-white);
+    color: var(--primary-red);
+    text-decoration: none;
+    border-radius: 50px;
+    font-weight: 700;
+    font-size: 1.1rem;
+    margin-top: 20px;
+    transition: all 0.3s ease;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+.download-btn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+}
+
+.download-btn svg {
+    margin-right: 12px;
+    width: 24px;
+    height: 24px;
+}
+
+/* Animations */
+.fade-up {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: opacity 0.8s ease-out, transform 0.8s ease-out;
+}
+
+.fade-up.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
